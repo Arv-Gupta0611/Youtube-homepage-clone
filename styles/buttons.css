@@ -1,0 +1,33 @@
+  .subscribe-button{
+    background-color: red;
+    color: white;
+    border: none;
+    height: 39px;
+    width: 111px;
+    border-radius: 29px;
+    cursor: pointer;
+    margin-right: 10px;
+  }
+
+  .join-button{
+    background-color:white;
+    color: blue;
+    height: 36px;
+    width: 70px;
+    border-color: rgb(96, 96, 255);
+    border-radius: 7px;
+    margin-right: 8px;
+
+  }
+
+  .tweet-button{
+    background-color: rgb(111, 205, 255);
+    color: white;
+    height: 40px;
+    width: 90px;
+    border-color: rgb(111, 205, 255);
+    border-radius: 20px;
+    font-weight: bold;
+    font-size: 15px;
+    font-style: oblique;
+  }

@@ -1,0 +1,160 @@
+.header{
+  background-color: rgb(255, 255, 255);
+  height: 55px;
+  
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  position: fixed;
+  top:0;
+  left: 0;
+  right: 0;
+  
+  border-bottom-width: 1px;
+  border-bottom-style: solid;
+  border-bottom-color: rgb(228, 228, 228);
+
+  z-index: 100;
+}
+.left-section{
+  margin-left: 25px;
+  width: 150px;
+  display: flex;
+  align-items: center;
+}
+.hamburger-menu{
+  height: 24px;
+  margin-right: 15px;
+}
+.youtube-logo{
+  height: 20px;
+  margin-left: 15px;
+}
+.middle-section{
+  flex: 1;
+  max-width: 500px;
+  margin-left: 70px;
+  margin-right: 35px;
+  display: flex;
+  align-items: center;
+  justify-content: end;
+}
+.search-box{
+  flex: 1;
+  max-width: 400px;
+  display: inline-block;
+  height: 34px;
+  padding-left: 14px;
+  font-size: 15px ;
+  border-width: 1px;
+  border-style: bold;
+  border-color: rgb(125, 125, 125);
+  border-radius: 2px;  box-shadow: inset 1px 2px 3px rgba(0,0,0,0.15);
+  width: 0;
+} 
+.search-box::placeholder{
+  font-family: Roboto,Arial;
+  font-size: 16px;
+}
+
+.search-lens{
+  height: 37px;
+  width: 60px;
+  background-color: rgb(235, 235, 235);
+  border:1px bold rgb(125, 125, 125) ;
+  border-radius: 2px;
+  margin-left: -1px;
+  margin-right: 10px;
+}
+.search-lens,
+.voice-search,
+.upload,
+.ytapp,
+.notification{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  
+}
+.search-lens .tooltip,
+.voice-search .tooltip,
+.upload .tooltip,
+.ytapp .tooltip,
+.notification .tooltip{
+  font-family: Roboto,Arial;
+  position: absolute;
+  background-color: grey;
+  color: white;
+  padding:4px 8px 4px 8px ;
+  border-radius: 2px;
+  font-size: 12px;
+  bottom:-30px;
+  opacity: 0;
+  transition: opacity 0.15s;
+  pointer-events: none;
+  white-space: nowrap;
+}
+.search-lens:hover .tooltip,
+.voice-search:hover .tooltip,
+.upload:hover .tooltip,
+.ytapp:hover .tooltip,
+.notification:hover .tooltip {
+  opacity: 1;
+}
+.lens-icon{
+  height: 23px;
+ 
+  
+}
+.voice-search{
+  height: 39px;
+  width: 40px;
+  border-radius: 20px;
+  border: none;
+  background-color: rgb(235, 235, 235);
+  
+}
+.mic-icon{
+  height: 23px;
+}
+.right-section{
+   width: 180px;
+   margin-right: 14px;
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   flex-shrink: 0;
+}
+.upload-icon{
+  height: 25px;
+
+}
+.ytapp-icon{
+  height: 25px;
+
+}
+.notification{
+  position: relative;
+}
+.notif-icon{
+  height: 25px;
+
+}
+.notif-number{
+  position: absolute;
+  top: 0;
+  right: 0;
+  background-color: red;
+  color: white;
+  border-radius: 50px;
+  font-family: Roboto,Arial;
+  font-size: 10px;
+  padding:2px 4px 2px 4px ;
+
+  
+}
+.channel-icon{
+  height: 25px;
+  border-radius: 14px;
+}
